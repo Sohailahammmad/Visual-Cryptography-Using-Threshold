@@ -1,15 +1,35 @@
-# Visual-Cryptography-Using-Threshold
-In this Project using java programming language has Hiding the data from unauthorised or intruders.
-It has like end-end encrypted using encryption and decryption using public key cryptography.
-# Image Encryption & Decryption GUI Using XOR Bitwise Operations (Java)
+Visual Cryptography Using Image Thresholding (Java)
 
-A desktop application built in **Java Swing** that encrypts and decrypts image files using symmetric **XOR (`^`) bitwise byte manipulation** with a user-defined numeric key.
+A desktop security application built in Java and Java Swing that protects sensitive image files from unauthorized access using symmetric XOR (^) bitwise byte manipulation and pixel thresholding techniques.
 
-## How It Works
-1. **GUI File Selection:** Uses `JFrame` and `JFileChooser` to accept an integer security key and select any target image file.
-2. **Byte-Level XOR Encryption:** Reads the image into a raw `byte[]` buffer via `FileInputStream` and applies `data[i] = (byte)(b ^ key)` across all bytes, scrambling the image header and pixel data so it cannot be opened or viewed.
-3. **Symmetric Decryption:** Running the application again on the encrypted file with the **exact same numeric key** reverses the XOR operation (`(A ^ K) ^ K = A`) and restores the original image.
+Overview
 
-## Technologies Used
-* **Language:** Java (SE 8+)
-* **GUI & I/O:** Java Swing (`JFrame`, `JFileChooser`), `FileInputStream`, `FileOutputStream`
+Unauthorized users often attempt to intercept or view confidential visual data. This application secures image files at the byte level using a user-defined numeric key, rendering the encrypted output completely unreadable until decrypted with the exact matching key.
+
+Key Features
+
+• Interactive Desktop GUI: Built with JFrame and JFileChooser for intuitive key entry and one-click image file selection.
+• Symmetric Bitwise Encryption: Reads raw image bytes via FileInputStream and applies data[i] = (byte)(b ^ key) across the file buffer, scrambling both header metadata and pixel values.
+• Lossless Image Restoration: Re-running the process on the encrypted file with the identical numeric key reverses the XOR operation ((A ^ K) ^ K = A) to restore the original image intact.
+
+Technologies Used
+
+• Programming Language: Java (SE 8+)
+• GUI Framework: Java Swing (JFrame, JFileChooser, JButton, JTextField)
+• File Handling & I/O: FileInputStream, FileOutputStream
+
+How to Run Locally
+
+1. Clone the repository:bash
+git clone https://github.com
+Use code with caution.
+2. Navigate to the project folder and compile the Java files:bash
+javac ImageEncryptionGUI.java
+Use code with caution.
+3. Run the application:bash
+java ImageEncryptionGUI
+Use code with caution.
+
+Output Preview
+
+(Tip: Drag and drop a screenshot of your Java Swing window and an encrypted vs. decrypted image right here in the GitHub editor!)
