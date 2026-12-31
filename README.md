@@ -32,4 +32,5 @@ Use code with caution.
 
 Output Preview
 
-(Tip: Drag and drop a screenshot of your Java Swing window and an encrypted vs. decrypted image right here in the GitHub editor!)
+<img width="1010" height="626" alt="image" src="https://github.com/user-attachments/assets/18622248-05ff-4cb9-926f-5c4d791d3865" />
+
